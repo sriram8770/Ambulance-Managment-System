@@ -1,0 +1,5 @@
+104,8,7,10,11,6
+109,20,10,17,10,3
+104,12,10,10,10,2
+ID: 105, Starting X location: 13, Starting y location: 15, Ending X: 10, Ending Y: 14, Distance: 4
+ID: 109, Starting X location: 21, Starting y location: 11, Ending X: 20, Ending Y: 20, Distance: 10
